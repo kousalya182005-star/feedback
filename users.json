@@ -1,0 +1,112 @@
+{
+  "users": [
+    {
+      "id": 1784696018413,
+      "username": "demo2",
+      "phone": "1111111111",
+      "password": "$2b$10$YrgOoDpWXwSmWLqKyiEjmuBCP41303o.REJ77c0WXs0Nszb72FZ6a",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T04:53:38.413Z"
+    },
+    {
+      "id": 1784696093421,
+      "username": "kousalya",
+      "phone": "9876543210",
+      "password": "$2b$10$VIn87uOlSWYUK6/tXYT/9.Rlt8S4PRG89Rd0oke85e0mD8uZK9ZuW",
+      "otp": "987654321",
+      "last_login": null,
+      "created_at": "2026-07-22T04:54:53.421Z"
+    },
+    {
+      "id": 1784696614872,
+      "username": "demo3",
+      "phone": "2222222222",
+      "password": "$2b$10$MEa8Qw6qaqSW0m/kVz0Kc..B1uXskm13a9c46YLTd3HD8qGz4zbaW",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T05:03:34.872Z"
+    },
+    {
+      "id": 1784696686708,
+      "username": "demo4",
+      "phone": "3333333333",
+      "password": "$2b$10$11Fh22REPyy8Q3vpaED8BekWXUrbAs4UpsdJjvpDOz33rD9BXRkaq",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T05:04:46.708Z"
+    },
+    {
+      "id": 1784696779799,
+      "username": "demo5",
+      "phone": "4444444444",
+      "password": "$2b$10$hxLUXvCLuH7Wh1mnryjbpeFxh7hvAwX9LPek6ssFn8qY8oFkoRyYW",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T05:06:19.799Z"
+    },
+    {
+      "id": 1784696841742,
+      "username": "demo6",
+      "phone": "5555555555",
+      "password": "$2b$10$WstxmIynFhG9NtSWCJte6OpDWd9ge2EtorlphwD9dRII9ZSaDk4Pi",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T05:07:21.742Z"
+    },
+    {
+      "id": 1784700133257,
+      "username": "cmdtest",
+      "phone": "7777777777",
+      "password": "$2b$10$v2fzOdQF3Q7QcutRTG4.BeOWFuyV32GEdyE.XjQ8jKHfmBGJYXSB.",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T06:02:13.257Z"
+    },
+    {
+      "id": 1784701093104,
+      "username": "kousalya",
+      "phone": "9876543210",
+      "password": "$2b$10$/t7H6gfpOSkIZphzz2P6z.wW6aJY5ZL.4iYNMBgdlX2uCRBZdpyUy",
+      "otp": "987654321",
+      "last_login": null,
+      "created_at": "2026-07-22T06:18:13.104Z"
+    },
+    {
+      "id": 1784702969982,
+      "username": "kousalya",
+      "phone": "9876543210",
+      "password": "$2b$10$13a3WKtPqi/Q4OlAliedy.Jfibf2ifYB.QwGx6mtX1K8uDv4LC8GS",
+      "otp": "123456",
+      "last_login": null,
+      "created_at": "2026-07-22T06:49:29.982Z"
+    },
+    {
+      "id": 1784710416444,
+      "username": "sqliteuser",
+      "phone": "8888888888",
+      "password": "$2b$10$JT1V6CA8lDRz29JFuATnk..etm4sBOFo6WgVR/8p5jglwGmXJLKPy",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T08:53:36.444Z"
+    },
+    {
+      "id": 1784710475528,
+      "username": "sqliteuser2",
+      "phone": "9999999999",
+      "password": "$2b$10$2ImKqMlxLtEo7Lt0GIJeLO7jucI45DlSXYMqyyr.6stwpyWq8E3S2",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T08:54:35.528Z"
+    },
+    {
+      "id": 1784710568669,
+      "username": "sqliteuser3",
+      "phone": "1010101010",
+      "password": "$2b$10$kOjAFw9k9jafyie9vQ3yCOU71q60Ckyu49zCzzAD4BAXSvXe1bOBe",
+      "otp": null,
+      "last_login": null,
+      "created_at": "2026-07-22T08:56:08.669Z"
+    }
+  ]
+}

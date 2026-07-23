@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<div class="login-container">
+
+    <h1>Create Account</h1>
+
+    <form id="registerForm">
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Username" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Password" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-key"></i>
+            <input type="text" id="otp" placeholder="Enter OTP">
+        </div>
+
+        <button type="button" id="sendOtpBtn">
+            Send OTP
+        </button>
+
+        <br><br>
+
+        <button type="submit">
+            Create Account
+        </button>
+
+    </form>
+
+    <div class="links">
+        <a href="login.html">Already have an account?</a>
+    </div>
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>

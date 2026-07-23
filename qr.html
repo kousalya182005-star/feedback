@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .qr-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            text-align: center;
+        }
+        .qr-box {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+        }
+        .qr-box h1 {
+            margin-bottom: 16px;
+        }
+        .qr-box p {
+            margin: 12px 0 20px;
+        }
+        #qrCode {
+            width: 220px;
+            height: 220px;
+            margin: 0 auto;
+        }
+        .link-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: #4e6ef2;
+            color: white;
+            border-radius: 999px;
+            text-decoration: none;
+        }
+        .feedback-box {
+            margin-top: 20px;
+            padding: 16px;
+            background: #f7f7fb;
+            border-radius: 12px;
+            text-align: left;
+        }
+        .feedback-box input, .feedback-box textarea, .feedback-box select, .feedback-box button {
+            width: 100%;
+            margin-top: 8px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #d9dce8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="qr-container">
+    <div class="qr-box">
+        <h1>Welcome Back!</h1>
+        <p>Your login was successful. Scan this sample QR code to continue.</p>
+        <div id="qrCode"></div>
+
+        <div class="feedback-box">
+            <h3>Session Feedback</h3>
+            <form id="feedbackForm">
+                <input type="hidden" id="feedbackUsername" />
+                <label>Session Title</label>
+                <input type="text" id="sessionTitle" placeholder="e.g. Product Demo" required>
+                <label>Rating</label>
+                <select id="rating" required>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Good</option>
+                    <option value="3">3 - Average</option>
+                    <option value="2">2 - Poor</option>
+                    <option value="1">1 - Very Poor</option>
+                </select>
+                <label>Comments</label>
+                <textarea id="comments" rows="4" placeholder="Share your thoughts..."></textarea>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </div>
+
+        <a class="link-button" href="login.html">Sign out</a>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+<script>
+    const username = localStorage.getItem("loggedInUser") || "Guest";
+    document.getElementById("feedbackUsername").value = username;
+
+    const qr = new QRious({
+        element: document.getElementById("qrCode"),
+        value: `login:${username}:${new Date().toISOString()}`,
+        size: 220,
+        level: "H"
+    });
+
+    document.getElementById("feedbackForm").addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const payload = {
+            username,
+            sessionTitle: document.getElementById("sessionTitle").value.trim(),
+            rating: document.getElementById("rating").value,
+            comments: document.getElementById("comments").value.trim(),
+        };
+
+        try {
+            const response = await fetch("/feedback", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+            });
+
+            const data = await response.json();
+            alert(data.message || "Feedback submitted.");
+        } catch (error) {
+            alert("Unable to save feedback right now.");
+        }
+    });
+</script>
+</body>
+</html>
